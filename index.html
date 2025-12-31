@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="w-full bg-grey-900 min-h-screen font-serif p-2">
+
+  <header class="flex justify-between items-center p-5 shadow-lg bg-white mt-2 rounded-xl mb-6
+  bg-gradient-to-r from-yellow-500 to-purple-500">
+
+    <h1 class="font-bold text-2xl text-green-600">Students Dashboard</h1>
+
+    <div id="menubtn" class="w-[30px] h-[20px] flex flex-col justify-between">
+      <span class="block bg-black w-[20px] h-[5px]"></span>
+       <span  class="block bg-black w-[20px] h-[5px]"></span>
+        <span  class="block bg-black w-[20px] h-[5px]"></span>
+    </div>
+  </header>
+
+
+  <aside id="sidebar" class="fixed top-0 left-0 w-[10%] flex flex-col h-[100%] bg-blue-800 p-2 left-[-100%] ">
+
+      <button class=" border-1 border-black 
+      rounded-2xl bg-yellow-700 p-2 w-full mb-6 text-white text-xl hover:bg-yellow-900 transition-duration-300">Students</button>
+
+       <button class=" border-1 border-black
+          hover:bg-yellow-900 transition-duration-300 rounded-2xl bg-yellow-700 p-2 w-full mb-6 text-white text-xl ">Finance</button>
+
+        <button class=" border-1 border-black  hover:bg-yellow-900 transition-duration-300
+         rounded-2xl bg-yellow-700 p-2 w-full mb-6 text-white text-xl">Teachers</button>
+
+         <button class=" border-1 border-black  hover:bg-yellow-900 transition-duration-300
+          rounded-2xl bg-yellow-700 p-2 w-full mb-6 text-white text-xl">Dashboard</button>
+
+          <button class=" border-1 border-black  hover:bg-yellow-900 transition-duration-300
+           rounded-2xl bg-yellow-700 p-2 w-full mb-6 text-white text-xl">Assignment</button>
+  </aside>
+
+
+        <section>
+         <form id="loginform" class="border-black shadow-lg border-2 p-5 w-full rounded-2xl max-w-sm mx-auto bg-gradient-to-r from-pink-500 to-purple-500 ">
+ 
+        <label class="block text-xl font-serif font-bold" for="userinput">Login</label>
+       <input class="shadow-lg block bg-white w-full p-1 rounded-2xl mb-3   " type="text" placeholder="Enter your name" id="userinput">
+
+        <label  class="block text-xl font-serif font-bold" for="passwordinput">Password</label>
+         <input  class="shadow-lg block bg-white w-full p-1 rounded-2xl mb-3"   type="password" id="passwordinput">
+
+         <div class="flex flex-col justify-between items-center">
+          <button id="loginbtn" class="bg-blue-400 px-2 text-white py-1 rounded-xl hover:bg-blue-900 transition-duration-300">Login</button>
+
+          <p class="italic font-serif text-md">Have no account yet? Register below</p>
+         <button id="registerbtn" class="bg-red-400 px-2 text-white py-1 rounded-xl hover:bg-red-900 transition-duration-300 " >Register</button>
+         
+         </div>
+ 
+        </form>
+
+
+        <form id="regform" class="border 2 border-black mt-2 max-w-sm mx-auto p-7  bg-gradient-to-r from-indigo-500 to-green-500 rounded-xl hidden ">
+
+          <h3 class="font-serif font-bold p-2 text-white  text-center text-xl">Register Here</h3>
+
+          <label class="block text-xl font-serif font-bold" for="reguser">Username</label>
+          <input class="shadow-lg block bg-white w-full p-1 rounded-2xl mb-3" type="text" id="reguser" placeholder="Enter your username">
+
+          <label  class="block text-xl font-serif font-bold" for="regAdmissionno">Admission number</label>
+          <input class="shadow-lg block bg-white w-full p-1 rounded-2xl mb-3" type="text" id="regAdmission" placeholder="Enter your Admision no">
+
+
+          <label  class="block text-xl font-serif font-bold" for="regschoolid">School regstration number</label>
+          <input class="shadow-lg block bg-white w-full p-1 rounded-2xl mb-3" type="text" id="regschoolid" placeholder="Enter your School regstration number">
+
+
+          <label  class="block text-xl font-serif font-bold" for="regstream/class">Class/Stream</label>
+          <input class="shadow-lg block bg-white w-full p-1 rounded-2xl mb-3" type="text" id="regstream" placeholder="Enter your Class/Stream">
+
+          <label  class="block text-xl font-serif font-bold" for="password">Set Password</label>
+          <input class="shadow-lg block bg-white w-full p-1 rounded-2xl mb-3" type="password" id="regpass" placeholder="Enter your Set Password ">
+        
+
+          <div class="flex items-center justify-between">
+            <button id="backbtn"  class="bg-indigo-400 px-2 text-white shadow-lg py-1 rounded-xl hover:bg-indigo-900 transition-duration-300 ">Back</button>
+            <button  id="submitbtn" class="bg-red-400 px-2 text-white py-1 rounded-xl hover:bg-red-900 transition-duration-300 ">Submit</button>
+          </div>
+        </form>
+   
+
+
+  </section>
+
+
+
+  <section id="mainbody" class=" mt-4">
+  
+     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+      <div class="bg-blue-900 rounded-xl min-h-[200px] h-auto">
+        <h2 class="text-center">Nothing here bos just keep learning tailwind</h2>
+      </div>
+       <div class="bg-blue-900 rounded-xl min-h-[200px] h-auto"></div>
+        <div class="bg-blue-900 rounded-xl min-h-[200px] h-auto"></div>
+          <div class="bg-blue-900 rounded-xl min-h-[200px] h-auto"></div>
+     </div>
+     <button id="backfrommainbody" class="bg-red-400 px-2 text-white py-1 rounded-xl hover:bg-red-900 transition-duration-300 mt-4 " >back</button>
+  </section>
+
+
+
+</div>
+ <script src="https://cdn.tailwindcss.com"></script>
+<script src="script.js"></script>
+</body>
+</html>
